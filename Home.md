@@ -159,3 +159,19 @@ For a detailed list of changes, improvements, and bug fixes, please refer to the
 
 ---
 
+## License
+
+This project is released under the GNU General Public License (GNU/GPL).  
+For more information, please see the [LICENSE](LICENSE) file.
+
+---
+
+## References
+
+- [Joomla Plugin Documentation](https://docs.joomla.org/Plugin)
+- [Google Tag Manager Web Documentation](https://developers.google.com/tag-platform/tag-manager/web)
+- [Joomla Extension Installation Guide](https://docs.joomla.org/Installing_an_extension)
+
+---
+
+*Thank you for using rKonik GTM! For additional support or inquiries, please contact [extensions@rkonik.com](mailto:extensions@rkonik.com) or visit [rkonik.com](http://rkonik.com).*
