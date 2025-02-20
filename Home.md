@@ -1,3 +1,14 @@
+# rKonik GTM Plugin Wiki
+
+Welcome to the official Wiki for the **rKonik GTM** plugin – a lightweight, powerful Joomla system plugin designed to simplify the integration of Google Tag Manager (GTM) into your website.
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+
 A simple Joomla 4 and newer plugin that makes it easier to add "Google Tag Manager" to your website.
 
 ## What is rKonik GTM?
