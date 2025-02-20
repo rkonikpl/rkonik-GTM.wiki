@@ -75,3 +75,87 @@ To install **rKonik GTM**, follow these steps:
 For more details, refer to the official [Joomla documentation on installing extensions](https://docs.joomla.org/Installing_an_extension).
 
 ---
+
+## Configuration
+
+After installation, configure the plugin settings:
+
+1. **Access the Plugin Settings:**  
+   - Go to **Extensions > Plugins**.
+   - Filter by "System" and search for "rKonik GTM".
+   - Open the plugin to view its parameters.
+
+2. **Enter Your GTM ID:**  
+   Input your Google Tag Manager ID (e.g., `GTM-XXXXXX`).  
+   *Note: The plugin validates the format to ensure the ID starts with "GTM-" followed by alphanumeric characters.*
+
+3. **Optional – Rename dataLayer:**  
+   Enable the `renameDataLayer` option if you wish to customize the name of the data layer.  
+   Provide a custom name in the `dataLayerName` field (defaults to "dataLayer").
+
+[[Screenshot: Plugin configuration page highlighting the GTM ID and dataLayer fields]]
+
+---
+
+## Plugin Manifest & Files
+
+The plugin's manifest file (XML) and installation script define its structure and requirements. Key details include:
+
+- **Manifest File (`rkonikgtm.xml`):**  
+  - Defines the plugin type (`plugin`), group (`system`), name, author, version, and other metadata.
+  - Specifies which files are part of the plugin (e.g., `rkonikgtm.php` and `index.html`).
+  - Configures language files for multi-language support (English and Polish).
+  - Includes configuration fields for GTM ID and dataLayer customization.
+
+- **Installation Script (`script.php`):**  
+  - Sets the minimum Joomla version (4.0) and PHP version.
+  - Ensures compatibility during installation and upgrades.
+
+These files ensure that the plugin integrates smoothly with Joomla's extension system.
+
+[[Screenshot: Code snippet from the manifest file highlighting key metadata]]
+
+---
+
+## Usage & Functionality
+
+The **rKonik GTM** plugin works by hooking into Joomla's rendering process:
+
+- **onBeforeRender:**  
+  Injects the primary GTM JavaScript into the `<head>` of your HTML output using Joomla’s WebAssetManager.
+
+- **onAfterRender:**  
+  Inserts a noscript version of the GTM iframe immediately after the opening `<body>` tag for fallback support.
+
+This dual-hook approach ensures that GTM is properly loaded for both modern browsers and those with JavaScript disabled.
+
+[[Diagram: Flowchart showing how onBeforeRender and onAfterRender integrate GTM into the page]]
+
+---
+
+## Troubleshooting
+
+- **GTM ID Format Issues:**  
+  If the provided GTM ID does not match the expected format (must start with "GTM-"), the plugin will log an error and default to a placeholder value.  
+  Check your Joomla logs (located in the directory specified by `log_path` in your `configuration.php`) for any error messages.
+
+- **Plugin Not Injecting Scripts:**  
+  Ensure that:
+  - The plugin is enabled.
+  - You are viewing a front-end page (not in the administrator area).
+  - The document type is HTML.
+  
+- **Log Files Location:**  
+  Joomla logs are typically located in the `/logs` folder in your Joomla root directory. Refer to your configuration for the exact path.
+
+[[Screenshot: Example of a Joomla log file entry related to the plugin]]
+
+---
+
+
+## Changelog
+
+For a detailed list of changes, improvements, and bug fixes, please refer to the [changelog.xml](https://raw.githubusercontent.com/rkonikpl/rkonik-GTM/main/changelog.xml) on GitHub.
+
+---
+
