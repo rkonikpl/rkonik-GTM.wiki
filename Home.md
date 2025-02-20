@@ -8,10 +8,70 @@ Welcome to the official Wiki for the **rKonik GTM** plugin – a lightweight, po
 
 - [Overview](#overview)
 - [Features](#features)
+- [Technical Requirements](#technical-requirements)
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Plugin Manifest & Files](#plugin-manifest--files)
+- [Usage & Functionality](#usage--functionality)
+- [Troubleshooting](#troubleshooting)
+- [Changelog](#changelog)
+- [Contributing](#contributing)
+- [License](#license)
+- [References](#references)
 
-A simple Joomla 4 and newer plugin that makes it easier to add "Google Tag Manager" to your website.
+---
 
-## What is rKonik GTM?
-This is a simple plugin designed to streamline the quick integration of Google Tag Manager. Its purpose is to simplify the process of installing Google Tag Manager, making it easier to manage tags on your website more efficiently. Simply input your Google Tag Manager ID, and the plugin will automatically handle the installation process, eliminating the need for a developer's assistance. This means that even individuals without specialized technical knowledge can leverage Google Tag Manager, significantly expediting and simplifying the tracking configuration process on their website.
+## Overview
 
-For more advanced users with expertise in data analysis and monitoring, there's also the option to customize the dataLayer name. This allows you to personalize the data structure within Google Tag Manager, which can be particularly valuable for advanced tracking and analysis needs. Thanks to this flexibility, the plugin can meet the requirements of both novice users and experienced professionals, enabling effective and customized tag management on your website.
+**rKonik GTM** is built to help you integrate Google Tag Manager seamlessly into Joomla 4 and newer versions. The plugin injects the necessary GTM scripts automatically into your website’s output. Whether you are a beginner needing a quick setup or an advanced user requiring custom dataLayer configuration, this plugin caters to both scenarios.
+
+[[Screenshot: Home page of the plugin on the Joomla Extensions Manager]]
+
+---
+
+## Features
+
+- **Quick and Simple Integration:**  
+  Just enter your GTM ID and let the plugin handle the rest.
+  
+- **Customizable Data Layer:**  
+  Advanced users can modify the dataLayer name for specialized tracking and analytics.
+
+- **Optimized for Joomla:**  
+  Designed specifically for Joomla 4+ and tested on multiple versions (including Joomla 5+).
+
+- **Automatic Script Injection:**  
+  Automatically injects both the main GTM script and the noscript fallback into your site’s output.
+
+[[Screenshot: Plugin settings page showing GTM ID and dataLayer configuration]]
+
+---
+
+## Technical Requirements
+
+- **PHP:** Minimum 7.2.5  
+- **Joomla:** Minimum version 4.0  
+- **Supported Joomla Versions:** 4.4, 4.3, 4.2, 4.1, 4.0, and 5+
+
+---
+
+## Installation
+
+To install **rKonik GTM**, follow these steps:
+
+1. **Download the Extension Package:**  
+   Get the latest release from the [GitHub Releases](https://github.com/rkonikpl/rkonik-GTM/releases) page.
+
+2. **Install via Joomla Extension Manager:**  
+   - Log into your Joomla Administrator panel.
+   - Navigate to **Extensions > Manage > Install**.
+   - Upload the package file.
+   
+   [[Screenshot: Joomla Extension Manager with package upload dialog open]]
+
+3. **Verify Installation:**  
+   Ensure that the plugin is listed and enabled in the **Extensions > Plugins** section under the **System** group.
+
+For more details, refer to the official [Joomla documentation on installing extensions](https://docs.joomla.org/Installing_an_extension).
+
+---
